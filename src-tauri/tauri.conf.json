@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schema.tauri.app/config/1",
+  "package": {
+    "productName": "DockPilot",
+    "version": "0.1.0"
+  },
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devPath": "http://localhost:5173",
+    "distDir": "../dist"
+  },
+  "tauri": {
+    "windows": [
+      {
+        "title": "DockPilot",
+        "width": 1480,
+        "height": 980,
+        "resizable": true,
+        "fullscreen": false,
+        "decorations": true
+      }
+    ],
+    "bundle": {
+      "active": true,
+      "identifier": "com.dockpilot.app",
+      "targets": ["deb", "appimage"],
+      "icon": [
+        "icons/icon-32.png",
+        "icons/icon-128.png",
+        "icons/icon-512.png",
+        "icons/icon.png"
+      ]
+    },
+    "allowlist": {
+      "all": false,
+      "shell": { "all": false }
+    },
+    "security": {
+      "dangerousRemoteDomainIpcAccess": [],
+      "csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self'"
+    }
+  }
+}
