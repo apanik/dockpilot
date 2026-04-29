@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --dp-bg: #e8edf4;
+  --dp-surface: rgba(255, 255, 255, 0.92);
+  --dp-surface-2: rgba(248, 250, 252, 0.98);
+  --dp-sidebar: rgba(247, 249, 252, 0.98);
+  --dp-line: rgba(15, 23, 42, 0.08);
+  --dp-line-strong: rgba(15, 23, 42, 0.14);
+  --dp-text: #0f172a;
+  --dp-muted: #64748b;
+  --dp-accent: #2563eb;
+  --dp-danger: #d9464f;
+  --dp-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(59, 130, 246, 0.18), transparent 28%),
+    radial-gradient(circle at top right, rgba(56, 189, 248, 0.12), transparent 24%),
+    linear-gradient(180deg, #eef3f8 0%, #e7edf4 100%);
+  color: var(--dp-text);
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    'SF Pro Display',
+    'SF Pro Text',
+    'Segoe UI',
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.22);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.table-row-hover {
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.table-row-hover:hover {
+  background: rgba(37, 99, 235, 0.05);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(18px);
+  box-shadow: var(--dp-shadow);
+}
+
+.mac-window {
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background: linear-gradient(180deg, rgba(251, 252, 254, 0.98), rgba(244, 247, 250, 0.98));
+  box-shadow: var(--dp-shadow);
+}
+
+.mac-segment {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--dp-line);
+}
+
+.mac-segment-active {
+  background: rgba(37, 99, 235, 0.12);
+  border-color: rgba(37, 99, 235, 0.22);
+}
